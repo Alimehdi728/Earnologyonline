@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Courses - Earnology Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            dark: '#111827',
+                            teal: '#14b8a6',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .filter-btn.active {
+            background-color: #14b8a6;
+            color: white;
+            border-color: #14b8a6;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+
+    <nav class="bg-white border-b sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="Home.html" class="text-xl font-bold text-brand-dark">EARNOLOGY <span class="text-brand-teal">Academy</span></a>
+            <a href="Home.html" class="text-sm font-bold text-gray-500 hover:text-brand-teal transition">← Back to Home</a>
+        </div>
+    </nav>
+
+    <header class="bg-white py-16 border-b">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-black text-brand-dark mb-4">Explore Our Courses</h1>
+            <p class="text-gray-500 max-w-2xl mx-auto">Sikhiye wo skills jo aapko financial independence dilwa sakti hain. Har course expert-led aur actionable hai.</p>
+        </div>
+    </header>
+
+    <section class="container mx-auto px-6 py-10">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex gap-2 overflow-x-auto pb-2 w-full md:w-auto">
+                <button class="filter-btn active px-6 py-2 rounded-full border border-gray-200 font-semibold text-sm transition-all hover:border-brand-teal whitespace-nowrap">All Courses</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-gray-200 font-semibold text-sm transition-all hover:border-brand-teal whitespace-nowrap">Freelancing</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-gray-200 font-semibold text-sm transition-all hover:border-brand-teal whitespace-nowrap">Marketing</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-gray-200 font-semibold text-sm transition-all hover:border-brand-teal whitespace-nowrap">E-Commerce</button>
+            </div>
+            
+            <div class="relative w-full md:w-72">
+                <input type="text" placeholder="Search courses..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-200 focus:border-brand-teal outline-none transition-all bg-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 absolute left-3 top-3 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            
+            <div class="bg-white rounded-3xl border border-gray-100 shadow-sm overflow-hidden hover:shadow-xl transition-all group">
+                <div class="h-48 bg-gray-100 flex items-center justify-center relative overflow-hidden">
+                    <span class="text-4xl font-black text-brand-teal opacity-20 group-hover:scale-110 transition-transform">UW</span>
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-lg text-[10px] font-bold uppercase tracking-wider text-brand-teal">Freelancing</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-lg text-brand-dark mb-2 group-hover:text-brand-teal transition-colors leading-tight">Upwork Mastery: Get Your First High-Paying Client</h3>
+                    <p class="text-gray-500 text-sm mb-6 line-clamp-2">Learn profile optimization and proposal writing from experts.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-brand-teal font-black">Free</span>
+                        <a href="upwork-mastery.html" class="bg-gray-900 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-brand-teal transition-colors">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-gray-100 shadow-sm overflow-hidden hover:shadow-xl transition-all group">
+                <div class="h-48 bg-gray-100 flex items-center justify-center relative overflow-hidden">
+                    <span class="text-4xl font-black text-brand-teal opacity-20 group-hover:scale-110 transition-transform">SH</span>
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-lg text-[10px] font-bold uppercase tracking-wider text-brand-teal">E-Commerce</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-lg text-brand-dark mb-2 group-hover:text-brand-teal transition-colors leading-tight">Shopify Dropshipping: 6-Figure Guide</h3>
+                    <p class="text-gray-500 text-sm mb-6 line-clamp-2">Complete blueprint for starting an e-commerce empire.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-brand-teal font-black">$99.00</span>
+                        <a href="shopify-course.html" class="bg-gray-900 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-brand-teal transition-colors">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-gray-100 shadow-sm overflow-hidden hover:shadow-xl transition-all group">
+                <div class="h-48 bg-gray-100 flex items-center justify-center relative overflow-hidden">
+                    <span class="text-4xl font-black text-brand-teal opacity-20 group-hover:scale-110 transition-transform">DM</span>
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1 rounded-lg text-[10px] font-bold uppercase tracking-wider text-brand-teal">Marketing</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-bold text-lg text-brand-dark mb-2 group-hover:text-brand-teal transition-colors leading-tight">Social Media Growth Strategies 2024</h3>
+                    <p class="text-gray-500 text-sm mb-6 line-clamp-2">Master algorithms on Instagram, TikTok, and LinkedIn.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-brand-teal font-black">Free</span>
+                        <a href="marketing.html" class="bg-gray-900 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-brand-teal transition-colors">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+    </main>
+
+    <footer class="bg-brand-dark text-gray-500 py-12 text-center border-t border-gray-800">
+        <p class="text-sm">© 2026 Earnology Academy. All Courses are updated regularly.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - Earnology Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            dark: '#111827',
+                            teal: '#14b8a6',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+
+    <nav class="bg-white border-b sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="Home.html" class="text-xl font-bold text-brand-dark flex items-center gap-2">
+                <span class="bg-brand-teal text-white w-8 h-8 flex items-center justify-center rounded-lg text-sm">$</span>
+                EARNOLOGY <span class="text-brand-teal font-medium">Academy</span>
+            </a>
+            <div class="hidden md:flex gap-6 items-center">
+                <a href="Home.html" class="text-gray-600 hover:text-brand-teal font-medium transition">Home</a>
+                <a href="all-courses.html" class="text-gray-600 hover:text-brand-teal font-medium transition">Courses</a>
+                <button class="bg-brand-dark text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-gray-800 transition">Join Community</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-brand-dark py-20 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-brand-teal/20 rounded-full blur-3xl"></div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-black mb-6">Free Learning <span class="text-brand-teal">Vault</span>.</h1>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto">Download exclusive guides, proposal templates, and tools to accelerate your earning potential.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="bg-white p-8 rounded-[2rem] border border-gray-100 shadow-sm hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-teal-50 text-brand-teal rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand-teal group-hover:text-white transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-brand-dark mb-3">Upwork Proposal Guide (PDF)</h3>
+                <p class="text-gray-500 text-sm mb-6 leading-relaxed">5 Tested templates that helped our students land $500+ projects on Upwork.</p>
+                <a href="#" class="inline-flex items-center gap-2 text-brand-teal font-bold hover:gap-3 transition-all">
+                    Download Free <span class="text-lg">↓</span>
+                </a>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] border border-gray-100 shadow-sm hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-indigo-50 text-indigo-500 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-indigo-500 group-hover:text-white transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-brand-dark mb-3">Shopify Store Checklist</h3>
+                <p class="text-gray-500 text-sm mb-6 leading-relaxed">A complete 25-point checklist to ensure your store is ready for the first sale.</p>
+                <a href="#" class="inline-flex items-center gap-2 text-indigo-500 font-bold hover:gap-3 transition-all">
+                    Get Access <span class="text-lg">↓</span>
+                </a>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] border border-gray-100 shadow-sm hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-orange-50 text-orange-500 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-orange-500 group-hover:text-white transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 00-1 1v1a2 2 0 11-4 0v-1a1 1 0 00-1-1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-brand-dark mb-3">Top AI Tools for Freelancers</h3>
+                <p class="text-gray-500 text-sm mb-6 leading-relaxed">Boost your productivity with these 10+ AI tools every freelancer needs in 2026.</p>
+                <a href="#" class="inline-flex items-center gap-2 text-orange-500 font-bold hover:gap-3 transition-all">
+                    View List <span class="text-lg">→</span>
+                </a>
+            </div>
+
+        </div>
+
+        <section class="mt-20 bg-teal-500 rounded-[3rem] p-10 md:p-16 text-center text-white relative overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Never Miss a Free Resource!</h2>
+                <p class="text-teal-100 mb-8 max-w-lg mx-auto">Haftawar naye resources aur earning tips seedha apne inbox mein hasil karein.</p>
+                <form class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+                    <input type="email" placeholder="Enter your email" class="flex-1 px-6 py-4 rounded-2xl text-gray-900 outline-none focus:ring-4 focus:ring-teal-300 transition-all">
+                    <button class="bg-brand-dark text-white px-8 py-4 rounded-2xl font-bold hover:bg-gray-800 transition-all active:scale-95">Subscribe</button>
+                </form>
+            </div>
+            <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-teal-400 rounded-full opacity-50"></div>
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-teal-600 rounded-full opacity-50"></div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white py-12 border-t text-center text-gray-400 text-sm">
+        <p>© 2026 Earnology Academy. Supporting Digital Growth in Pakistan.</p>
+    </footer>
+
+</body>
+</html>
